@@ -1,0 +1,165 @@
+#EXTM3U x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-chno="8058" tvg-name="TRT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" tvg-country="TR" tvg-language="tur" group-title="Favori",TRT 1
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8058.m3u8
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-chno="8046" tvg-name="Star TV" tvg-logo="https://i.imgur.com/9O3DHRB.png" tvg-country="TR" tvg-language="tur" group-title="Favori",Star TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8046.m3u8
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-chno="10845" tvg-name="Show TV" tvg-logo="https://i.imgur.com/1l7SCCu.png" 
+tvg-country="TR" tvg-language="tur" group-title="Favori",Show TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/10845.m3u8
+#EXTINF:-1 tvg-id="ShowTurk.tr" tvg-chno="8043" tvg-name="Show Turk" tvg-logo="https://i.imgur.com/fdZpGDj.png" tvg-country="TR" tvg-language="tur;bul" group-title="Favori",Show Turk
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8043.m3u8
+#EXTINF:-1 tvg-id="EuroD.tr" tvg-chno="7943" tvg-name="Euro D" tvg-logo="https://i.imgur.com/x9kHsXo.png" tvg-country="TR" tvg-language="tur" group-title="Favori",Euro D
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/7943.m3u8
+#EXTINF:-1 tvg-id="ATV.tr" tvg-chno="7911" tvg-name="ATV" tvg-logo="https://i.imgur.com/HyVUwFC.png" tvg-country="TR" tvg-language="tur" group-title="Favori",ATV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/7911.m3u8
+#EXTINF:-1 tvg-id="BeyazTV.tr" tvg-chno="7916" tvg-name="Beyaz TV" tvg-logo="https://i.imgur.com/uykIdML.png" tvg-country="TR" tvg-language="tur" group-title="Favori",Beyaz TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/7916.m3u8
+#EXTINF:-1 tvg-id="Kanal7.tr" tvg-chno="7995" tvg-name="Kanal 7" tvg-logo="https://i.imgur.com/0gq9xOm.png" tvg-country="TR" tvg-language="tur" group-title="Favori",Kanal 7
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/7995.m3u8
+#EXTINF:-1 tvg-id="Kanal7Avrupa.tr" tvg-chno="7996" tvg-name="Kanal 7 Avrupa" tvg-logo="https://i.imgur.com/wlfyj5l.png" tvg-country="TR" tvg-language="tur" group-title="Favori",Kanal 7 Avrupa
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/7996.m3u8
+#EXTINF:-1 tvg-id="A2TV.tr" tvg-chno="7900" tvg-name="A2TV" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png" tvg-country="TR" tvg-language="tur" group-title="Favori",A2TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/7900.m3u8
+#EXTINF:-1 tvg-id="TV8.tr" tvg-chno="8086" tvg-name="TV8" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" tvg-country="TR" tvg-language="tur" group-title="Favori",TV8
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8086.m3u8#EXTINF:-1 tvg-id="NOW.tr" tvg-chno="8024" tvg-name="NOW" tvg-logo="https://i.imgur.com/5EYjWK7.png" tvg-country="TR" tvg-language="tur" group-title="Favori",NOW
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8024.m3u8
+#EXTINF:-1 group-title="Favori",TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTTurk.tr" tvg-chno="8075" tvg-name="TRT Turk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png" tvg-country="TR" tvg-language="tur" group-title="Favori",TRT Turk
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8075.m3u8
+#EXTINF:-1 group-title="Favori",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master
+#EXTINF:-1 group-title="Favori",Euro D
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+#EXTINF:-1 group-title="Favori",ATV Avrupa
+https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8
+#EXTINF:-1 group-title="Favori",Kanal D Türk
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 tvg-id="ShowTurk.tr" tvg-chno="8043" tvg-name="Show Turk" tvg-logo="https://i.imgur.com/fdZpGDj.png" tvg-country="TR" tvg-language="tur;bul" group-title="Favori",Show Turk
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8043.m3u8
+#EXTINF:-1 group-title="Favori",Show Türk
+https://canlitvulusal.xyz/live/showturk/index.m3u8
+#EXTINF:-1 group-title="Favori",TV8
+https://tv8-live.daioncdn.net/tv8/tv8.m3u8
+#EXTINF:-1 tvg-id="ESTV.tr" tvg-chno="7940" tvg-name="ES TV" tvg-logo="https://i.imgur.com/epAEBrp.png" tvg-country="TR" tvg-language="tur" group-title="Favori",ES TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/7940.m3u8
+#EXTINF:-1 tvg-id="Kanal26.tr" tvg-chno="7989" tvg-name="Kanal 26" tvg-logo="https://i.imgur.com/Mr7XPii.png" tvg-country="TR" tvg-language="tur" group-title="Favori",Kanal 26
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/7989.m3u8
+#EXTINF:-1 tvg-id="Number1Ask.tr" tvg-chno="8026" tvg-name="Number 1 Ask" tvg-logo="https://i.imgur.com/slwbux7.png" tvg-country="TR" tvg-language="tur" group-title="Music",Number 1 Ask
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8026.m3u8
+#EXTINF:-1 tvg-id="Number1Damar.tr" tvg-chno="8027" tvg-name="Number 1 Damar" tvg-logo="https://i.imgur.com/rYtbAGZ.png" tvg-country="TR" tvg-language="tur" group-title="Music",Number 1 Damar
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8027.m3u8
+#EXTINF:-1 tvg-id="Number1Dance.tr" tvg-chno="8028" tvg-name="Number 1 Dance" tvg-logo="https://i.imgur.com/ZM4PSyq.png" tvg-country="TR" tvg-language="tur" group-title="Music",Number 1 Dance
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8028.m3u8
+#EXTINF:-1 tvg-id="Number1TV.tr" tvg-chno="8029" tvg-name="Number 1 TV" tvg-logo="https://i.imgur.com/02cDIBi.png" tvg-country="TR" tvg-language="tur" group-title="Music",Number 1 TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8029.m3u8
+#EXTINF:-1 tvg-id="OlayTurkTV.tr" tvg-chno="8030" tvg-name="OlayTurk TV" tvg-logo="https://i.imgur.com/e9ca6gc.png" tvg-country="TR" tvg-language="tur" group-title="Haber",OlayTurk TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8030.m3u8
+#EXTINF:-1 tvg-id="PowerDance.tr" tvg-chno="8032" tvg-name="Power Dance" tvg-logo="https://i.imgur.com/QpPteBO.png" tvg-country="TR" tvg-language="tur" group-title="Music",Power Dance
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8032.m3u8
+#EXTINF:-1 tvg-id="PowerLove.tr" tvg-chno="8033" tvg-name="Power Love" tvg-logo="https://i.imgur.com/0RzUswR.png" tvg-country="TR" tvg-language="tur" group-title="Music",Power Love
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8033.m3u8
+#EXTINF:-1 tvg-id="PowerTV.tr" tvg-chno="8034" tvg-name="Power TV" tvg-logo="https://i.imgur.com/XSL1gd7.png" tvg-country="TR" tvg-language="tur" group-title="Music",Power TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8034.m3u8
+#EXTINF:-1 tvg-id="PowerTurkAkustik.tr" tvg-chno="8035" tvg-name="PowerTurk Akustik" tvg-logo="https://i.imgur.com/driabBO.png" tvg-country="TR" tvg-language="tur" group-title="Music",PowerTurk Akustik
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8035.m3u8
+#EXTINF:-1 tvg-id="PowerTurkSlow.tr" tvg-chno="8036" tvg-name="PowerTurk Slow" tvg-logo="https://i.imgur.com/tQSoQXW.png" tvg-country="TR" tvg-language="tur" group-title="Music",PowerTurk Slow
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8036.m3u8
+#EXTINF:-1 tvg-id="PowerTurkTaptaze.tr" tvg-chno="8037" tvg-name="PowerTurk Taptaze" tvg-logo="https://i.imgur.com/a5nW3HU.png" tvg-country="TR" tvg-language="tur" group-title="Music",PowerTurk Taptaze
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8037.m3u8
+#EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-chno="8038" tvg-name="PowerTurk TV" tvg-logo="https://i.imgur.com/9OPoXQG.png" tvg-country="TR" tvg-language="tur" group-title="Music",PowerTurk TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8038.m3u8
+#EXTINF:-1 tvg-id="SozcuTV.tr" tvg-chno="8044" tvg-name="Sozcu TV" tvg-logo="https://i.imgur.com/BxpdvsG.png" tvg-country="TR" tvg-language="tur" group-title="Haber",Sozcu TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/8044.m3u8
+#EXTINF:-1 group-title="Favori",Das Erste
+https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
+#EXTINF:-1 group-title="Favori",ZDF
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="ZDF.de" tvg-chno="2205" tvg-name="ZDF" tvg-logo="https://i.imgur.com/rtLb6m9.png" tvg-country="DE" tvg-language="deu" group-title="Favori",ZDF
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/2205.m3u8
+#EXTINF:-1 group-title="Favori",WDR Fernsehen
+https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
+#EXTINF:-1 group-title="Favori",WDR Dortmund
+https://wdr-live.ard-mcdn.de/wdr/dortmund/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="RTL.de" tvg-chno="2119" tvg-name="RTL" tvg-logo="https://i.imgur.com/94K94k2.png" tvg-country="DE" tvg-language="deu" group-title="Favori",RTL
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/2119.m3u8
+#EXTINF:-1 tvg-id="VOX.de" tvg-chno="2197" tvg-name="VOX" tvg-logo="https://i.imgur.com/QPcmfZb.png" tvg-country="DE" tvg-language="deu" group-title="Favori",VOX
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/2197.m3u8
+#EXTINF:-1 tvg-id="ProSieben.de" tvg-chno="2097" tvg-name="ProSieben" tvg-logo="https://i.imgur.com/zZOk3nh.png" tvg-country="DE" tvg-language="deu" group-title="Favori",ProSieben
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/2097.m3u8
+#EXTINF:-1 tvg-id="kabeleins.de" tvg-chno="1910" tvg-name="kabel eins" tvg-logo="https://i.imgur.com/6pulSHZ.png" tvg-country="DE" tvg-language="deu" group-title="Favori",kabel eins
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1910.m3u8
+#EXTINF:-1 tvg-id="RTLZwei.de" tvg-chno="2121" tvg-name="RTL Zwei" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png" tvg-country="DE" tvg-language="deu" group-title="Favori",RTL Zwei
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/2121.m3u8
+#EXTINF:-1 tvg-id="RTLSuper.de" tvg-chno="2120" tvg-name="RTL Super" tvg-logo="https://i.imgur.com/KbdK8t9.png" tvg-country="DE" tvg-language="deu" group-title="Favori",RTL Super
+https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="SAT1Gold.de" tvg-chno="2133" tvg-name="SAT.1 Gold" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png" tvg-country="DE" tvg-language="deu" group-title="Favori",SAT.1 Gold
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/2133.m3u8
+#EXTINF:-1 tvg-id="sixx.de" tvg-chno="2139" tvg-name="sixx" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png" tvg-country="DE" tvg-language="deu" group-title="Favori",sixx
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/2139.m3u8
+#EXTINF:-1 tvg-id="Nitro.de" tvg-chno="1953" tvg-name="Nitro" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png" tvg-country="DE" tvg-language="deu" group-title="Favori",Nitro
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1953.m3u8
+#EXTINF:-1 tvg-id="Sport1.de" tvg-chno="2160" tvg-name="Sport1" tvg-logo="https://i.imgur.com/Tsjt7v9.png" tvg-country="DE" tvg-language="deu" group-title="Spor",Sport1
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/2160.m3u8
+#EXTINF:-1 tvg-id="WELT.de" tvg-chno="2201" tvg-name="WELT" tvg-logo="https://i.imgur.com/s4TZoxx.png" tvg-country="DE" tvg-language="deu" group-title="Info",WELT
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/2201.m3u8
+#EXTINF:-1 tvg-id="ntv.de" tvg-chno="1938" tvg-name="n-tv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/N-tv_logo-september2017.svg/960px-N-tv_logo-september2017.svg.png" tvg-country="DE" tvg-language="deu" group-title="Info",n-tv
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1938.m3u8
+#EXTINF:-1 tvg-id="Nachrichten360.de" tvg-chno="1940" tvg-name="Nachrichten 360" tvg-logo="https://i.imgur.com/CwxYslK.png" tvg-country="DE" tvg-language="deu" group-title="Info",Nachrichten 360
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1940.m3u8
+#EXTINF:-1 tvg-id="WeltderWunderTV.de" tvg-chno="2202" tvg-name="Welt der Wunder TV" tvg-logo="https://i.imgur.com/DLXssJe.png" tvg-country="DE" tvg-language="deu" group-title="Info",Welt der Wunder TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/2202.m3u8
+#EXTINF:-1 tvg-id="YOLTV.de" tvg-chno="2204" tvg-name="YOL TV" tvg-logo="https://i.imgur.com/rTBX6lS.png" tvg-country="DE" tvg-language="tur" group-title="Haber",YOL TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/2204.m3u8
+#EXTINF:-1 tvg-id="ASpor.tr" tvg-chno="7899" tvg-name="A Spor" tvg-logo="https://i.imgur.com/ZhkZzLf.png" tvg-country="TR" tvg-language="tur" group-title="Spor",A Spor
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/7899.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehen.de" tvg-chno="1941" tvg-name="NDR Fernsehen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png" tvg-country="DE" tvg-language="deu" group-title="Favori",NDR Fernsehen
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1941.m3u8
+#EXTINF:-1 tvg-id="RAN1.de" tvg-chno="2106" tvg-name="RAN1" tvg-logo="https://i.imgur.com/zRg2BEa.png" tvg-country="DE" tvg-language="deu" group-title="Spor",RAN1
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/2106.m3u8
+#EXTINF:-1 tvg-id="ZDFinfo.de" tvg-chno="2206" tvg-name="ZDFinfo" tvg-logo="https://i.imgur.com/vtq1IWp.png" tvg-country="DE" tvg-language="deu" group-title="Info",ZDFinfo
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/2206.m3u8
+#EXTINF:-1 tvg-id="ZDFneo.de" tvg-chno="2207" tvg-name="ZDFneo" tvg-logo="https://i.imgur.com/1JIIGgL.png" tvg-country="DE" tvg-language="deu" group-title="Info",ZDFneo
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/2207.m3u8
+#EXTINF:-1 tvg-id="BenguturkTV.tr" tvg-chno="7915" tvg-name="Benguturk TV" tvg-logo="https://i.imgur.com/p3ON1oX.png" tvg-country="TR" tvg-language="tur" group-title="Haber",Benguturk TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/7915.m3u8
+#EXTINF:-1 tvg-id="HaberGlobal.tr" tvg-chno="7978" tvg-name="Haber Global" tvg-logo="https://i.imgur.com/fu6XeGS.png" tvg-country="TR" tvg-language="tur" group-title="Haber",Haber Global
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/7978.m3u8
+#EXTINF:-1 tvg-id="HaberturkTV.tr" tvg-chno="7980" tvg-name="Haberturk TV" tvg-logo="https://i.imgur.com/6Tw3rUp.png" tvg-country="TR" tvg-language="tur" group-title="Haber",Haberturk TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/7980.m3u8
+#EXTINF:-1 tvg-id="HalkTV.tr" tvg-chno="7981" tvg-name="Halk TV" tvg-logo="https://i.imgur.com/xM0HA30.png" tvg-country="TR" tvg-language="tur" group-title="Haber",Halk TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/7981.m3u8
+#EXTINF:-1 tvg-id="Cine1.tr" tvg-chno="10687" tvg-name="Cine 1" tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" tvg-country="TR" tvg-language="tur" group-title="Sinema",Cine 1
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/10687.m3u8
+#EXTINF:-1 tvg-id="DMAX.tr" tvg-chno="11060" tvg-name="DMAX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" 
+tvg-country="TR" tvg-language="tur" group-title="Sinema",DMAX
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/11060.m3u8
+#EXTINF:-1 tvg-id="TivibuSpor.tr" tvg-chno="11061" tvg-name="Tivibu Spor" tvg-logo="https://i.imgur.com/qvrKQY3.png" tvg-country="TR" tvg-language="tur" group-title="Spor",Tivibu Spor
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/11061.m3u8
+#EXTINF:-1 tvg-id="3sat.de" tvg-chno="1821" tvg-name="3sat" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png" tvg-country="DE" tvg-language="deu" group-title="Favori",3sat
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1821.m3u8
+#EXTINF:-1 tvg-id="ARDalpha.de" tvg-chno="1832" tvg-name="ARD-alpha" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png" tvg-country="DE" tvg-language="deu" group-title="Info",ARD-alpha
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1832.m3u8
+#EXTINF:-1 tvg-id="arte.de" tvg-chno="1834" tvg-name="arte" tvg-logo="https://i.imgur.com/ecXMjNl.png" tvg-country="DE" tvg-language="deu" group-title="Info",arte
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1834.m3u8
+#EXTINF:-1 tvg-id="BRFernsehen.de" tvg-chno="1851" tvg-name="BR Fernsehen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_Bayerischer_Rundfunk_2024.svg/960px-Logo_Bayerischer_Rundfunk_2024.svg.png" tvg-country="DE" tvg-language="deu" group-title="Favori",BR Fernsehen
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1851.m3u8
+#EXTINF:-1 tvg-id="DeluxeDance.de" tvg-chno="1877" tvg-name="Deluxe Dance" tvg-logo="https://i.imgur.com/Qu7t15Y.png" tvg-country="DE" tvg-language="eng" group-title="Music",Deluxe Dance
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1877.m3u8
+#EXTINF:-1 tvg-id="DeluxeMusic.de" tvg-chno="1879" tvg-name="Deluxe Music" tvg-logo="https://i.imgur.com/HimuPPb.png" tvg-country="DE" tvg-language="deu" group-title="Music",Deluxe Music
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1879.m3u8
+#EXTINF:-1 tvg-id="DeluxeRap.de" tvg-chno="1880" tvg-name="Deluxe Rap" tvg-logo="https://i.imgur.com/s3h67hx.png" tvg-country="DE" tvg-language="eng;deu" group-title="Music",Deluxe Rap
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1880.m3u8
+#EXTINF:-1 tvg-id="Dokusat.de" tvg-chno="1884" tvg-name="Dokusat" tvg-logo="https://i.imgur.com/GadfTwF.png" tvg-country="DE" tvg-language="deu" group-title="Info",Dokusat
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1884.m3u8
+#EXTINF:-1 tvg-id="GrjngoWesternMovies.de" tvg-chno="1897" tvg-name="Grjngo Western Movies" tvg-logo="https://i.imgur.com/wFqhK3p.png" tvg-country="DE" tvg-language="eng;deu" group-title="Sinema",Grjngo Western Movies
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1897.m3u8
+#EXTINF:-1 tvg-id="DMF.de" tvg-chno="1883" tvg-name="DMF" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg" tvg-country="DE" tvg-language="deu" group-title="Werbung",DMF
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/1883.m3u8
+
+
+
+
+
+
+
